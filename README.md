@@ -36,6 +36,14 @@ Open the HTML report after a run:
 npx playwright show-report
 ```
 
+Run the standalone multiple-context example:
+
+```bash
+npx ts-node tests/02_multiple_contexts.ts
+```
+
+In VS Code, Code Runner uses the project-local `ts-node` installation for TypeScript files.
+
 The tests are in `tests/`, and Playwright is configured in `playwright.config.ts`. The current suite checks the Playwright website title and verifies that the **Get started** link opens the Installation page.
 
 ## Continuous integration
