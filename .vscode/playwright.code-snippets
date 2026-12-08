@@ -1,0 +1,15 @@
+{
+  "Create Playwright Test": {
+    "scope": "typescript",
+    "prefix": [
+      "create",
+      "create-pw"
+    ],
+    "body": [
+      "import { test, expect} from '@playwright/test';",
+      "",
+      "test(\"${1:Verify}\", async({page})=>{});"
+    ],
+    "description": "Create a basic Playwright test with a changeable test title"
+  }
+}
