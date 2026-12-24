@@ -9,3 +9,7 @@ node_modules/
 /allure-report/
 .vercel
 .env
+
+# Custom TTA reporter output
+/tta-report/
+/reports/

@@ -1,0 +1,541 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: 10_WebTables\Excercise_Webtable.spec.ts >> Select a user from the webtable to delete
+- Location: tests\10_WebTables\Excercise_Webtable.spec.ts:3:1
+
+# Error details
+
+```
+Error: locator.check: Error: Not a checkbox or radio button
+Call log:
+  - waiting for locator('#employee-table tbody tr').filter({ hasText: 'Kabir.Khan' }).locator('td').nth(1)
+    - locator resolved to <td class="username">Kabir.Khan</td>
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - 'region "Announcement: Playwright Automation Mastery new batch" [ref=e2]':
+    - generic [ref=e3]: LIVE
+    - link "Playwright Automation Mastery" [ref=e5] [cursor=pointer]:
+      - /url: https://class.thetestingacademy.com/playwright-automation-mastery-course
+    - generic [ref=e6]: New batch
+    - generic [ref=e7]: "|"
+    - generic [ref=e8]:
+      - text: Code
+      - code [ref=e9]: PROMODE
+    - link "Enroll" [ref=e10] [cursor=pointer]:
+      - /url: https://class.thetestingacademy.com/playwright-automation-mastery-course
+    - link "Chat on WhatsApp" [ref=e11] [cursor=pointer]:
+      - /url: https://sdet.live/WhatsApp
+      - text: ☎
+    - button "Dismiss banner" [ref=e12] [cursor=pointer]: ×
+  - generic [ref=e13]:
+    - complementary "Practice navigation" [ref=e14]:
+      - generic [ref=e15]:
+        - link "T The Testing Academy" [ref=e16] [cursor=pointer]:
+          - /url: /playwright/index.html
+          - generic [ref=e17]: T
+          - strong [ref=e19]: The Testing Academy
+        - button "Toggle sidebar" [ref=e20] [cursor=pointer]
+      - generic [ref=e24]:
+        - searchbox "/" [ref=e28]
+        - generic [ref=e29]: /
+      - navigation [ref=e30]:
+        - generic [ref=e31]:
+          - button "JavaScript" [expanded] [ref=e32] [cursor=pointer]
+          - list [ref=e39]:
+            - listitem [ref=e40]:
+              - link "Overview" [ref=e41] [cursor=pointer]:
+                - /url: /playwright/learn/javascript/index.html
+            - listitem [ref=e47]:
+              - link "Foundations (ch 1-4)" [ref=e48] [cursor=pointer]:
+                - /url: /playwright/learn/javascript/foundations.html
+            - listitem [ref=e51]:
+              - generic [ref=e52]:
+                - generic [ref=e54]: Control flow (ch 5-7)
+                - generic [ref=e55]: soon
+            - listitem [ref=e56]:
+              - generic [ref=e57]:
+                - generic [ref=e59]: Data structures (ch 8-12)
+                - generic [ref=e60]: soon
+            - listitem [ref=e61]:
+              - generic [ref=e62]:
+                - generic [ref=e64]: Functions (ch 9 + 13)
+                - generic [ref=e65]: soon
+            - listitem [ref=e66]:
+              - generic [ref=e67]:
+                - generic [ref=e69]: Async (ch 14-15)
+                - generic [ref=e70]: soon
+            - listitem [ref=e71]:
+              - generic [ref=e72]:
+                - generic [ref=e74]: OOP (ch 16-17)
+                - generic [ref=e75]: soon
+            - listitem [ref=e76]:
+              - link "JS notes" [ref=e77] [cursor=pointer]:
+                - /url: /playwright/notes.html
+        - generic [ref=e84]:
+          - button "TypeScript" [expanded] [ref=e85] [cursor=pointer]
+          - list [ref=e92]:
+            - listitem [ref=e93]:
+              - link "Overview" [ref=e94] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html
+            - listitem [ref=e100]:
+              - link "Setup + basics" [ref=e101] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-1
+            - listitem [ref=e104]:
+              - link "Types deep dive" [ref=e105] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-2
+            - listitem [ref=e108]:
+              - link "Interfaces" [ref=e109] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-3
+            - listitem [ref=e112]:
+              - link "Enums" [ref=e113] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-4
+            - listitem [ref=e116]:
+              - link "Generics" [ref=e117] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-5
+            - listitem [ref=e120]:
+              - link "Access modifiers + classes" [ref=e121] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-6
+        - generic [ref=e124]:
+          - button "Playwright fundamentals" [expanded] [ref=e125] [cursor=pointer]
+          - list [ref=e132]:
+            - listitem [ref=e133]:
+              - link "Overview" [ref=e134] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-fundamentals/overview.html
+            - listitem [ref=e140]:
+              - link "Architecture deep dive" [ref=e141] [cursor=pointer]:
+                - /url: /playwright/playwright-e2e-architecture-blueprint.html
+            - listitem [ref=e144]:
+              - link "LangChain agent guide" [ref=e145] [cursor=pointer]:
+                - /url: /playwright/playwright-agent-with-langchain.html
+            - listitem [ref=e148]:
+              - link "Playwright MCP tutorial" [ref=e149] [cursor=pointer]:
+                - /url: /playwright/playwright-mcp.html
+            - listitem [ref=e152]:
+              - link "AI agents guide" [ref=e153] [cursor=pointer]:
+                - /url: /playwright/playwright-ai-agents.html
+            - listitem [ref=e156]:
+              - link "Curriculum hub" [ref=e157] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-fundamentals/index.html
+            - listitem [ref=e160]:
+              - link "Multiple Element Filter" [ref=e161] [cursor=pointer]:
+                - /url: /playwright/multiple_element_filter.html
+            - listitem [ref=e167]:
+              - link "Web Table Directory" [ref=e168] [cursor=pointer]:
+                - /url: /playwright/webtable.html
+            - listitem [ref=e176]:
+              - link "QA Profile Form" [ref=e177] [cursor=pointer]:
+                - /url: /playwright/tables/practice.html
+            - listitem [ref=e183]:
+              - link "Companies Table" [ref=e184] [cursor=pointer]:
+                - /url: /playwright/tables/webtable.html
+            - listitem [ref=e190]:
+              - link "Tall Buildings Table" [ref=e191] [cursor=pointer]:
+                - /url: /playwright/tables/webtable1.html
+            - listitem [ref=e196]:
+              - link "Custom Dropdowns" [ref=e197] [cursor=pointer]:
+                - /url: /playwright/tables/dropdowns.html
+            - listitem [ref=e203]:
+              - link "Select Box Variants" [ref=e204] [cursor=pointer]:
+                - /url: /playwright/tables/select-boxes.html
+            - listitem [ref=e210]:
+              - link "Sortable Admin Table" [ref=e211] [cursor=pointer]:
+                - /url: /playwright/tables/sortable.html
+            - listitem [ref=e218]:
+              - link "Cricket Scorecard" [ref=e219] [cursor=pointer]:
+                - /url: /playwright/tables/scorecard.html
+            - listitem [ref=e225]:
+              - link "Frames overview" [ref=e226] [cursor=pointer]:
+                - /url: /playwright/frames/index.html
+            - listitem [ref=e231]:
+              - link "Multi-frame frameset" [ref=e232] [cursor=pointer]:
+                - /url: /playwright/frames/multi-frames.html
+            - listitem [ref=e240]:
+              - link "Nested iframes" [ref=e241] [cursor=pointer]:
+                - /url: /playwright/frames/nested-iframes.html
+            - listitem [ref=e248]:
+              - link "Courses frameset" [ref=e249] [cursor=pointer]:
+                - /url: /playwright/frames/courses-frameset.html
+            - listitem [ref=e254]:
+              - link "SVG locators" [ref=e255] [cursor=pointer]:
+                - /url: /playwright/widgets/svg.html
+            - listitem [ref=e262]:
+              - link "Shadow DOM" [ref=e263] [cursor=pointer]:
+                - /url: /playwright/widgets/shadow-dom.html
+            - listitem [ref=e268]:
+              - link "Calendar / date picker" [ref=e269] [cursor=pointer]:
+                - /url: /playwright/widgets/calendar.html
+            - listitem [ref=e274]:
+              - link "Drag and drop" [ref=e275] [cursor=pointer]:
+                - /url: /playwright/widgets/dnd.html
+            - listitem [ref=e278]:
+              - link "Toasts and notifications" [ref=e279] [cursor=pointer]:
+                - /url: /playwright/widgets/toasts.html
+            - listitem [ref=e282]:
+              - link "Native dialogs" [ref=e283] [cursor=pointer]:
+                - /url: /playwright/widgets/dialogs.html
+            - listitem [ref=e288]:
+              - link "Hover menus" [ref=e289] [cursor=pointer]:
+                - /url: /playwright/widgets/hover-menu.html
+            - listitem [ref=e294]:
+              - link "Right-click menu" [ref=e295] [cursor=pointer]:
+                - /url: /playwright/widgets/context-menu.html
+            - listitem [ref=e300]:
+              - link "Keyboard navigation" [ref=e301] [cursor=pointer]:
+                - /url: /playwright/widgets/keyboard-form.html
+            - listitem [ref=e307]:
+              - link "Windows and Tabs" [ref=e308] [cursor=pointer]:
+                - /url: /playwright/widgets/windows-tabs.html
+            - listitem [ref=e311]:
+              - link "Upload and Download" [ref=e312] [cursor=pointer]:
+                - /url: /playwright/widgets/upload-download.html
+            - listitem [ref=e315]:
+              - link "Scroll" [ref=e316] [cursor=pointer]:
+                - /url: /playwright/widgets/scroll.html
+            - listitem [ref=e322]:
+              - link "Assertions (expect)" [ref=e323] [cursor=pointer]:
+                - /url: /playwright/widgets/expect.html
+            - listitem [ref=e328]:
+              - link "Test modifiers, hooks, data" [ref=e329] [cursor=pointer]:
+                - /url: /playwright/widgets/test-modifiers.html
+            - listitem [ref=e332]:
+              - link "Data-driven + POM" [ref=e333] [cursor=pointer]:
+                - /url: /playwright/widgets/data-driven.html
+            - listitem [ref=e340]:
+              - link "Network interception" [ref=e341] [cursor=pointer]:
+                - /url: /playwright/network/intercept.html
+            - listitem [ref=e346]:
+              - link "TTACart demo" [ref=e347] [cursor=pointer]:
+                - /url: /playwright/ttacart/index.html
+            - listitem [ref=e354]:
+              - link "TTAStays booking" [ref=e355] [cursor=pointer]:
+                - /url: /playwright/booking/index.html
+            - listitem [ref=e361]:
+              - link "Advance Playwright framework" [ref=e362] [cursor=pointer]:
+                - /url: /playwright/advance-framework.html
+        - generic [ref=e368]:
+          - button "Playwright API Testing" [expanded] [ref=e369] [cursor=pointer]
+          - list [ref=e376]:
+            - listitem [ref=e377]:
+              - link "Overview" [ref=e378] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-api/index.html
+            - listitem [ref=e384]:
+              - link "CRUD basics" [ref=e385] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-api/crud.html
+            - listitem [ref=e388]:
+              - link "Auth + Schema" [ref=e389] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-api/auth-schema.html
+            - listitem [ref=e392]:
+              - link "Network monitoring" [ref=e393] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-api/network.html
+        - generic [ref=e396]:
+          - button "Playwright BDD (Cucumber)" [expanded] [ref=e397] [cursor=pointer]
+          - list [ref=e405]:
+            - listitem [ref=e406]:
+              - link "Overview" [ref=e407] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-cucumber/index.html
+            - listitem [ref=e413]:
+              - link "Setup + first run" [ref=e414] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-cucumber/setup.html
+            - listitem [ref=e417]:
+              - link "Data-driven" [ref=e418] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-cucumber/data-driven.html
+            - listitem [ref=e421]:
+              - link "CI + tags + env" [ref=e422] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-cucumber/ci-tags-env.html
+        - generic [ref=e425]:
+          - button "Playwright DevOps" [expanded] [ref=e426] [cursor=pointer]
+          - list [ref=e435]:
+            - listitem [ref=e436]:
+              - link "NPM Registry (JFrog/Nexus)" [ref=e437] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-registry/index.html
+            - listitem [ref=e440]:
+              - link "Docker setup" [ref=e441] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-docker/index.html
+            - listitem [ref=e444]:
+              - link "Sharding multi-container" [ref=e445] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-shard/index.html
+        - generic [ref=e448]:
+          - button "Playwright AI" [expanded] [ref=e449] [cursor=pointer]
+          - list [ref=e457]:
+            - listitem [ref=e458]:
+              - link "Curriculum hub" [ref=e459] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-ai-agents/index.html
+            - listitem [ref=e462]:
+              - link "Framework + AI (V2)" [ref=e463] [cursor=pointer]:
+                - /url: /playwright/advance-framework-ai.html
+            - listitem [ref=e466]:
+              - link "TTACart + AI live demo" [ref=e467] [cursor=pointer]:
+                - /url: /playwright/ttacart-ai/index.html
+            - listitem [ref=e470]:
+              - link "TTA AI Chat sandbox" [ref=e471] [cursor=pointer]:
+                - /url: /playwright/ai-chat/index.html
+        - generic [ref=e474]:
+          - button "Playwright MCP" [expanded] [ref=e475] [cursor=pointer]
+          - list [ref=e484]:
+            - listitem [ref=e485]:
+              - link "Curriculum hub" [ref=e486] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-mcp/index.html
+        - generic [ref=e489]:
+          - button "Playwright CLI" [expanded] [ref=e490] [cursor=pointer]
+          - list [ref=e497]:
+            - listitem [ref=e498]:
+              - link "Curriculum hub" [ref=e499] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-cli/index.html
+            - listitem [ref=e502]:
+              - link "SnapLocator (Chrome ext)" [ref=e503] [cursor=pointer]:
+                - /url: /playwright/snaplocator.html
+      - generic [ref=e509]:
+        - generic [ref=e510]: © The Testing Academy · 2026
+        - button "Toggle dark mode" [ref=e511] [cursor=pointer]
+    - generic [ref=e514]:
+      - banner [ref=e515]:
+        - button "Open sidebar" [ref=e516] [cursor=pointer]
+        - generic [ref=e519]:
+          - link "Practice" [ref=e520] [cursor=pointer]:
+            - /url: /playwright/index.html
+          - strong [ref=e523]: Web Table Directory
+        - generic [ref=e524]:
+          - generic [ref=e525]: 10 rows
+          - button "Toggle dark mode" [ref=e526] [cursor=pointer]
+      - main [ref=e532]:
+        - region "Web Table Employee Directory" [ref=e533]:
+          - generic [ref=e534]: Locator practice · Web table
+          - heading [level=1] [ref=e536]:
+            - text: Web Table
+            - emphasis [ref=e537]: Employee Directory
+          - paragraph [ref=e538]:
+            - text: A realistic employee table built for practising XPath sibling traversal, CSS
+            - code [ref=e539]: :has()
+            - text: ", checkbox selection, and extracting row data. The data is intentionally Indianised so the names feel familiar."
+          - generic [ref=e540]:
+            - generic [ref=e541]:
+              - strong [ref=e542]: "10"
+              - generic [ref=e543]: Employee rows
+            - generic [ref=e544]:
+              - strong [ref=e545]: "7"
+              - generic [ref=e546]: Visible columns
+            - generic [ref=e547]:
+              - strong [ref=e548]: "3"
+              - generic [ref=e549]: Selector patterns
+            - generic [ref=e550]:
+              - strong [ref=e551]: "0"
+              - generic [ref=e552]: External APIs
+        - region "Web table practice workspace" [ref=e553]:
+          - generic [ref=e554]:
+            - generic [ref=e555]:
+              - generic [ref=e556]:
+                - heading "CloudOps India Employee Directory" [level=2] [ref=e557]
+                - paragraph [ref=e558]: Use this table to practise locating rows, checkboxes, and sibling columns.
+              - generic [ref=e559]: Practice page
+            - generic "Table tools" [ref=e560]:
+              - searchbox "Search employee table" [ref=e561]
+              - button "Select Cloud QA" [ref=e562] [cursor=pointer]
+              - button "Clear" [ref=e563] [cursor=pointer]
+            - table "Employee Management System table" [ref=e565]:
+              - rowgroup [ref=e566]:
+                - row [ref=e567]:
+                  - columnheader "Select" [ref=e568]
+                  - columnheader "Username" [ref=e569]
+                  - columnheader "Employee Name" [ref=e570]
+                  - columnheader "User Role" [ref=e571]
+                  - columnheader "City" [ref=e572]
+                  - columnheader "Project" [ref=e573]
+                  - columnheader "Status" [ref=e574]
+              - rowgroup [ref=e575]:
+                - row [ref=e576]:
+                  - cell [ref=e577]:
+                    - checkbox "Select Aarav.Sharma" [ref=e578] [cursor=pointer]
+                  - cell "Aarav.Sharma" [ref=e579]
+                  - cell "AS Aarav Sharma EMP-1001" [ref=e580]:
+                    - generic [ref=e581]:
+                      - generic [ref=e582]: AS
+                      - generic [ref=e583]:
+                        - strong [ref=e584]: Aarav Sharma
+                        - generic [ref=e585]: EMP-1001
+                  - cell "QA Engineer" [ref=e586]
+                  - cell "Pune" [ref=e587]
+                  - cell "Cloud QA" [ref=e588]
+                  - cell "Active" [ref=e589]
+                - row [ref=e591]:
+                  - cell [ref=e592]:
+                    - checkbox "Select Priya.Nair" [ref=e593] [cursor=pointer]
+                  - cell "Priya.Nair" [ref=e594]
+                  - cell "PN Priya Nair EMP-1002" [ref=e595]:
+                    - generic [ref=e596]:
+                      - generic [ref=e597]: PN
+                      - generic [ref=e598]:
+                        - strong [ref=e599]: Priya Nair
+                        - generic [ref=e600]: EMP-1002
+                  - cell "Product Owner" [ref=e601]
+                  - cell "Bengaluru" [ref=e602]
+                  - cell "Nimbus CRM" [ref=e603]
+                  - cell "Active" [ref=e604]
+                - row [ref=e606]:
+                  - cell [ref=e607]:
+                    - checkbox "Select Rohan.Mehta" [ref=e608] [cursor=pointer]
+                  - cell "Rohan.Mehta" [ref=e609]
+                  - cell "RM Rohan Mehta EMP-1003" [ref=e610]:
+                    - generic [ref=e611]:
+                      - generic [ref=e612]: RM
+                      - generic [ref=e613]:
+                        - strong [ref=e614]: Rohan Mehta
+                        - generic [ref=e615]: EMP-1003
+                  - cell "SDET Lead" [ref=e616]
+                  - cell "Gurugram" [ref=e617]
+                  - cell "Cloud QA" [ref=e618]
+                  - cell "Active" [ref=e619]
+                - row [ref=e621]:
+                  - cell [ref=e622]:
+                    - checkbox "Select Ananya.Iyer" [ref=e623] [cursor=pointer]
+                  - cell "Ananya.Iyer" [ref=e624]
+                  - cell "AI Ananya Iyer EMP-1004" [ref=e625]:
+                    - generic [ref=e626]:
+                      - generic [ref=e627]: AI
+                      - generic [ref=e628]:
+                        - strong [ref=e629]: Ananya Iyer
+                        - generic [ref=e630]: EMP-1004
+                  - cell "DevOps Engineer" [ref=e631]
+                  - cell "Chennai" [ref=e632]
+                  - cell "Monsoon Pay" [ref=e633]
+                  - cell "Onboarding" [ref=e634]
+                - row [ref=e636]:
+                  - cell [ref=e637]:
+                    - checkbox "Select Kabir.Khan" [ref=e638] [cursor=pointer]
+                  - cell "Kabir.Khan" [ref=e639]
+                  - cell "KK Kabir Khan EMP-1005" [ref=e640]:
+                    - generic [ref=e641]:
+                      - generic [ref=e642]: KK
+                      - generic [ref=e643]:
+                        - strong [ref=e644]: Kabir Khan
+                        - generic [ref=e645]: EMP-1005
+                  - cell "Security Tester" [ref=e646]
+                  - cell "Hyderabad" [ref=e647]
+                  - cell "Udaan Risk" [ref=e648]
+                  - cell "Active" [ref=e649]
+                - row [ref=e651]:
+                  - cell [ref=e652]:
+                    - checkbox "Select Meera.Rao" [ref=e653] [cursor=pointer]
+                  - cell "Meera.Rao" [ref=e654]
+                  - cell "MR Meera Rao EMP-1006" [ref=e655]:
+                    - generic [ref=e656]:
+                      - generic [ref=e657]: MR
+                      - generic [ref=e658]:
+                        - strong [ref=e659]: Meera Rao
+                        - generic [ref=e660]: EMP-1006
+                  - cell "Automation Architect" [ref=e661]
+                  - cell "Mumbai" [ref=e662]
+                  - cell "Cloud Ledger" [ref=e663]
+                  - cell "Active" [ref=e664]
+                - row [ref=e666]:
+                  - cell [ref=e667]:
+                    - checkbox "Select Vikram.Singh" [ref=e668] [cursor=pointer]
+                  - cell "Vikram.Singh" [ref=e669]
+                  - cell "VS Vikram Singh EMP-1007" [ref=e670]:
+                    - generic [ref=e671]:
+                      - generic [ref=e672]: VS
+                      - generic [ref=e673]:
+                        - strong [ref=e674]: Vikram Singh
+                        - generic [ref=e675]: EMP-1007
+                  - cell "API Tester" [ref=e676]
+                  - cell "Noida" [ref=e677]
+                  - cell "Bharat API" [ref=e678]
+                  - cell "Inactive" [ref=e679]
+                - row [ref=e681]:
+                  - cell [ref=e682]:
+                    - checkbox "Select Neha.Patel" [ref=e683] [cursor=pointer]
+                  - cell "Neha.Patel" [ref=e684]
+                  - cell "NP Neha Patel EMP-1008" [ref=e685]:
+                    - generic [ref=e686]:
+                      - generic [ref=e687]: NP
+                      - generic [ref=e688]:
+                        - strong [ref=e689]: Neha Patel
+                        - generic [ref=e690]: EMP-1008
+                  - cell "Release Manager" [ref=e691]
+                  - cell "Ahmedabad" [ref=e692]
+                  - cell "Cloud Retail" [ref=e693]
+                  - cell "Active" [ref=e694]
+                - row [ref=e696]:
+                  - cell [ref=e697]:
+                    - checkbox "Select Ishaan.Das" [ref=e698] [cursor=pointer]
+                  - cell "Ishaan.Das" [ref=e699]
+                  - cell "ID Ishaan Das EMP-1009" [ref=e700]:
+                    - generic [ref=e701]:
+                      - generic [ref=e702]: ID
+                      - generic [ref=e703]:
+                        - strong [ref=e704]: Ishaan Das
+                        - generic [ref=e705]: EMP-1009
+                  - cell "Manual Tester" [ref=e706]
+                  - cell "Kolkata" [ref=e707]
+                  - cell "Cloud QA" [ref=e708]
+                  - cell "Onboarding" [ref=e709]
+                - row [ref=e711]:
+                  - cell [ref=e712]:
+                    - checkbox "Select Sana.Qureshi" [ref=e713] [cursor=pointer]
+                  - cell "Sana.Qureshi" [ref=e714]
+                  - cell "SQ Sana Qureshi EMP-1010" [ref=e715]:
+                    - generic [ref=e716]:
+                      - generic [ref=e717]: SQ
+                      - generic [ref=e718]:
+                        - strong [ref=e719]: Sana Qureshi
+                        - generic [ref=e720]: EMP-1010
+                  - cell "Data QA Analyst" [ref=e721]
+                  - cell "Indore" [ref=e722]
+                  - cell "Sky Analytics" [ref=e723]
+                  - cell "Active" [ref=e724]
+            - generic [ref=e726]:
+              - generic [ref=e727]:
+                - generic [ref=e728]: 10 visible rows
+                - generic [ref=e729]: 0 selected
+              - generic [ref=e730]: Selected usernames will appear here.
+          - complementary "Lesson and solution" [ref=e731]:
+            - generic [ref=e732]:
+              - heading "What students should practise" [level=2] [ref=e733]
+              - paragraph [ref=e734]: The page is the problem. Try these on your own first — the solution stays hidden until you reveal it.
+              - list [ref=e735]:
+                - listitem [ref=e736]: Click the checkbox beside a username using XPath preceding-sibling.
+                - listitem [ref=e737]:
+                  - text: Find a complete row using CSS
+                  - code [ref=e738]: tr:has(td:text(...))
+                  - text: .
+                - listitem [ref=e739]: Read all the data after a username using following-sibling columns.
+                - listitem [ref=e740]: Filter rows by team, city, role, or status without relying on hardcoded row numbers.
+            - group [ref=e741]:
+              - generic "Playwright solution Try the practice first — reveal the snippet only when you need a hint. Show solution" [ref=e742] [cursor=pointer]:
+                - generic [ref=e746]:
+                  - strong [ref=e747]: Playwright solution
+                  - generic [ref=e748]: Try the practice first — reveal the snippet only when you need a hint.
+                - generic [ref=e749]: Show solution
+```
+
+# Test source
+
+```ts
+  1  | import {test, expect} from '@playwright/test'
+  2  | 
+  3  | test("Select a user from the webtable to delete", async({page}) =>{
+  4  | 
+  5  | await page.goto("https://app.thetestingacademy.com/playwright/webtable");
+  6  | 
+  7  | let employeeTableRowKabir = await page.locator('#employee-table tbody tr').filter({hasText: "Kabir.Khan"})
+  8  | 
+  9  | let delChekBoxKabir =  employeeTableRowKabir.locator('td').nth(1);
+  10 | console.log(await delChekBoxKabir.innerText());
+  11 | 
+> 12 | await delChekBoxKabir.check();
+     |                       ^ Error: locator.check: Error: Not a checkbox or radio button
+  13 | 
+  14 | 
+  15 | 
+  16 | })
+```

@@ -1,0 +1,8 @@
+{
+  "vehicleName": "Hyundai i10",
+  "ownerName": "Lin T",
+  "regNumber": "",
+  "vehicleType": "Hatchback",
+  "year": "2007",
+  "notes": "Amazing Car"
+}

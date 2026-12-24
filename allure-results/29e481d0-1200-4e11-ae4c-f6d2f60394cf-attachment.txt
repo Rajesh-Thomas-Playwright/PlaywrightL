@@ -1,0 +1,33 @@
+16
+locator('footer a').first()
+About Us
+locator('footer a').nth(1)
+Delivery Information
+locator('footer a').nth(2)
+Privacy Policy
+locator('footer a').nth(3)
+Terms & Conditions
+locator('footer a').nth(4)
+Contact Us
+locator('footer a').nth(5)
+Returns
+locator('footer a').nth(6)
+Site Map
+locator('footer a').nth(7)
+Brands
+locator('footer a').nth(8)
+Gift Certificates
+locator('footer a').nth(9)
+Affiliate
+locator('footer a').nth(10)
+Specials
+locator('footer a').nth(11)
+Support Center
+locator('footer a').nth(12)
+My Account
+locator('footer a').nth(13)
+Order History
+locator('footer a').nth(14)
+Wish List
+locator('footer a').nth(15)
+Newsletter

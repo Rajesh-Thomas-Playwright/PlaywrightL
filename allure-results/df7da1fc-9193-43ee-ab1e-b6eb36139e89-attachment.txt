@@ -1,0 +1,4 @@
+Row 1: Promise { <pending> }
+Row 2: Promise { <pending> }
+Row 3: Promise { <pending> }
+Row 4: Promise { <pending> }

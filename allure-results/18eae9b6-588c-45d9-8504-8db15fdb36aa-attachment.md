@@ -1,0 +1,496 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: 12_Iframe_WIndows\29_iframe.spec.ts >> Verify user can access with iframe elements
+- Location: tests\12_Iframe_WIndows\29_iframe.spec.ts:3:1
+
+# Error details
+
+```
+Test timeout of 30000ms exceeded.
+```
+
+```
+Error: locator.click: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for locator('#frame-one').contentFrame().getByRole('button', { name: '/Submit registration/i' })
+  - operation was aborted: Test timeout of 30000ms exceeded.
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=f9e1]:
+  - 'region "Announcement: Playwright Automation Mastery new batch" [ref=f9e2]':
+    - generic [ref=f9e3]: LIVE
+    - link "Playwright Automation Mastery" [ref=f9e5] [cursor=pointer]:
+      - /url: https://class.thetestingacademy.com/playwright-automation-mastery-course
+    - generic [ref=f9e6]: New batch
+    - generic [ref=f9e7]: "|"
+    - generic [ref=f9e8]:
+      - text: Code
+      - code [ref=f9e9]: PROMODE
+    - link "Enroll" [ref=f9e10] [cursor=pointer]:
+      - /url: https://class.thetestingacademy.com/playwright-automation-mastery-course
+    - link "Chat on WhatsApp" [ref=f9e11] [cursor=pointer]:
+      - /url: https://sdet.live/WhatsApp
+      - text: ☎
+    - button "Dismiss banner" [ref=f9e12] [cursor=pointer]: ×
+  - generic [ref=f9e13]:
+    - complementary "Practice navigation" [ref=f9e14]:
+      - generic [ref=f9e15]:
+        - link "T The Testing Academy" [ref=f9e16] [cursor=pointer]:
+          - /url: /playwright/index.html
+          - generic [ref=f9e17]: T
+          - strong [ref=f9e19]: The Testing Academy
+        - button "Toggle sidebar" [ref=f9e20] [cursor=pointer]
+      - generic [ref=f9e24]:
+        - searchbox "/" [ref=f9e28]
+        - generic [ref=f9e29]: /
+      - navigation [ref=f9e30]:
+        - generic [ref=f9e31]:
+          - button "JavaScript" [expanded] [ref=f9e32] [cursor=pointer]
+          - list [ref=f9e39]:
+            - listitem [ref=f9e40]:
+              - link "Overview" [ref=f9e41] [cursor=pointer]:
+                - /url: /playwright/learn/javascript/index.html
+            - listitem [ref=f9e47]:
+              - link "Foundations (ch 1-4)" [ref=f9e48] [cursor=pointer]:
+                - /url: /playwright/learn/javascript/foundations.html
+            - listitem [ref=f9e51]:
+              - generic [ref=f9e52]:
+                - generic [ref=f9e54]: Control flow (ch 5-7)
+                - generic [ref=f9e55]: soon
+            - listitem [ref=f9e56]:
+              - generic [ref=f9e57]:
+                - generic [ref=f9e59]: Data structures (ch 8-12)
+                - generic [ref=f9e60]: soon
+            - listitem [ref=f9e61]:
+              - generic [ref=f9e62]:
+                - generic [ref=f9e64]: Functions (ch 9 + 13)
+                - generic [ref=f9e65]: soon
+            - listitem [ref=f9e66]:
+              - generic [ref=f9e67]:
+                - generic [ref=f9e69]: Async (ch 14-15)
+                - generic [ref=f9e70]: soon
+            - listitem [ref=f9e71]:
+              - generic [ref=f9e72]:
+                - generic [ref=f9e74]: OOP (ch 16-17)
+                - generic [ref=f9e75]: soon
+            - listitem [ref=f9e76]:
+              - link "JS notes" [ref=f9e77] [cursor=pointer]:
+                - /url: /playwright/notes.html
+        - generic [ref=f9e84]:
+          - button "TypeScript" [expanded] [ref=f9e85] [cursor=pointer]
+          - list [ref=f9e92]:
+            - listitem [ref=f9e93]:
+              - link "Overview" [ref=f9e94] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html
+            - listitem [ref=f9e100]:
+              - link "Setup + basics" [ref=f9e101] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-1
+            - listitem [ref=f9e104]:
+              - link "Types deep dive" [ref=f9e105] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-2
+            - listitem [ref=f9e108]:
+              - link "Interfaces" [ref=f9e109] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-3
+            - listitem [ref=f9e112]:
+              - link "Enums" [ref=f9e113] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-4
+            - listitem [ref=f9e116]:
+              - link "Generics" [ref=f9e117] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-5
+            - listitem [ref=f9e120]:
+              - link "Access modifiers + classes" [ref=f9e121] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-6
+        - generic [ref=f9e124]:
+          - button "Playwright fundamentals" [expanded] [ref=f9e125] [cursor=pointer]
+          - list [ref=f9e132]:
+            - listitem [ref=f9e133]:
+              - link "Overview" [ref=f9e134] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-fundamentals/overview.html
+            - listitem [ref=f9e140]:
+              - link "Architecture deep dive" [ref=f9e141] [cursor=pointer]:
+                - /url: /playwright/playwright-e2e-architecture-blueprint.html
+            - listitem [ref=f9e144]:
+              - link "LangChain agent guide" [ref=f9e145] [cursor=pointer]:
+                - /url: /playwright/playwright-agent-with-langchain.html
+            - listitem [ref=f9e148]:
+              - link "Playwright MCP tutorial" [ref=f9e149] [cursor=pointer]:
+                - /url: /playwright/playwright-mcp.html
+            - listitem [ref=f9e152]:
+              - link "AI agents guide" [ref=f9e153] [cursor=pointer]:
+                - /url: /playwright/playwright-ai-agents.html
+            - listitem [ref=f9e156]:
+              - link "Curriculum hub" [ref=f9e157] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-fundamentals/index.html
+            - listitem [ref=f9e160]:
+              - link "Multiple Element Filter" [ref=f9e161] [cursor=pointer]:
+                - /url: /playwright/multiple_element_filter.html
+            - listitem [ref=f9e167]:
+              - link "Web Table Directory" [ref=f9e168] [cursor=pointer]:
+                - /url: /playwright/webtable.html
+            - listitem [ref=f9e176]:
+              - link "QA Profile Form" [ref=f9e177] [cursor=pointer]:
+                - /url: /playwright/tables/practice.html
+            - listitem [ref=f9e183]:
+              - link "Companies Table" [ref=f9e184] [cursor=pointer]:
+                - /url: /playwright/tables/webtable.html
+            - listitem [ref=f9e190]:
+              - link "Tall Buildings Table" [ref=f9e191] [cursor=pointer]:
+                - /url: /playwright/tables/webtable1.html
+            - listitem [ref=f9e196]:
+              - link "Custom Dropdowns" [ref=f9e197] [cursor=pointer]:
+                - /url: /playwright/tables/dropdowns.html
+            - listitem [ref=f9e203]:
+              - link "Select Box Variants" [ref=f9e204] [cursor=pointer]:
+                - /url: /playwright/tables/select-boxes.html
+            - listitem [ref=f9e210]:
+              - link "Sortable Admin Table" [ref=f9e211] [cursor=pointer]:
+                - /url: /playwright/tables/sortable.html
+            - listitem [ref=f9e218]:
+              - link "Cricket Scorecard" [ref=f9e219] [cursor=pointer]:
+                - /url: /playwright/tables/scorecard.html
+            - listitem [ref=f9e225]:
+              - link "Frames overview" [ref=f9e226] [cursor=pointer]:
+                - /url: index.html
+            - listitem [ref=f9e231]:
+              - link "Multi-frame frameset" [ref=f9e232] [cursor=pointer]:
+                - /url: multi-frames.html
+            - listitem [ref=f9e240]:
+              - link "Nested iframes" [ref=f9e241] [cursor=pointer]:
+                - /url: nested-iframes.html
+            - listitem [ref=f9e248]:
+              - link "Courses frameset" [ref=f9e249] [cursor=pointer]:
+                - /url: courses-frameset.html
+            - listitem [ref=f9e254]:
+              - link "SVG locators" [ref=f9e255] [cursor=pointer]:
+                - /url: /playwright/widgets/svg.html
+            - listitem [ref=f9e262]:
+              - link "Shadow DOM" [ref=f9e263] [cursor=pointer]:
+                - /url: /playwright/widgets/shadow-dom.html
+            - listitem [ref=f9e268]:
+              - link "Calendar / date picker" [ref=f9e269] [cursor=pointer]:
+                - /url: /playwright/widgets/calendar.html
+            - listitem [ref=f9e274]:
+              - link "Drag and drop" [ref=f9e275] [cursor=pointer]:
+                - /url: /playwright/widgets/dnd.html
+            - listitem [ref=f9e278]:
+              - link "Toasts and notifications" [ref=f9e279] [cursor=pointer]:
+                - /url: /playwright/widgets/toasts.html
+            - listitem [ref=f9e282]:
+              - link "Native dialogs" [ref=f9e283] [cursor=pointer]:
+                - /url: /playwright/widgets/dialogs.html
+            - listitem [ref=f9e288]:
+              - link "Hover menus" [ref=f9e289] [cursor=pointer]:
+                - /url: /playwright/widgets/hover-menu.html
+            - listitem [ref=f9e294]:
+              - link "Right-click menu" [ref=f9e295] [cursor=pointer]:
+                - /url: /playwright/widgets/context-menu.html
+            - listitem [ref=f9e300]:
+              - link "Keyboard navigation" [ref=f9e301] [cursor=pointer]:
+                - /url: /playwright/widgets/keyboard-form.html
+            - listitem [ref=f9e307]:
+              - link "Windows and Tabs" [ref=f9e308] [cursor=pointer]:
+                - /url: /playwright/widgets/windows-tabs.html
+            - listitem [ref=f9e311]:
+              - link "Upload and Download" [ref=f9e312] [cursor=pointer]:
+                - /url: /playwright/widgets/upload-download.html
+            - listitem [ref=f9e315]:
+              - link "Scroll" [ref=f9e316] [cursor=pointer]:
+                - /url: /playwright/widgets/scroll.html
+            - listitem [ref=f9e322]:
+              - link "Assertions (expect)" [ref=f9e323] [cursor=pointer]:
+                - /url: /playwright/widgets/expect.html
+            - listitem [ref=f9e328]:
+              - link "Test modifiers, hooks, data" [ref=f9e329] [cursor=pointer]:
+                - /url: /playwright/widgets/test-modifiers.html
+            - listitem [ref=f9e332]:
+              - link "Data-driven + POM" [ref=f9e333] [cursor=pointer]:
+                - /url: /playwright/widgets/data-driven.html
+            - listitem [ref=f9e340]:
+              - link "Network interception" [ref=f9e341] [cursor=pointer]:
+                - /url: /playwright/network/intercept.html
+            - listitem [ref=f9e346]:
+              - link "TTACart demo" [ref=f9e347] [cursor=pointer]:
+                - /url: /playwright/ttacart/index.html
+            - listitem [ref=f9e354]:
+              - link "TTAStays booking" [ref=f9e355] [cursor=pointer]:
+                - /url: /playwright/booking/index.html
+            - listitem [ref=f9e361]:
+              - link "Advance Playwright framework" [ref=f9e362] [cursor=pointer]:
+                - /url: /playwright/advance-framework.html
+        - generic [ref=f9e368]:
+          - button "Playwright API Testing" [expanded] [ref=f9e369] [cursor=pointer]
+          - list [ref=f9e376]:
+            - listitem [ref=f9e377]:
+              - link "Overview" [ref=f9e378] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-api/index.html
+            - listitem [ref=f9e384]:
+              - link "CRUD basics" [ref=f9e385] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-api/crud.html
+            - listitem [ref=f9e388]:
+              - link "Auth + Schema" [ref=f9e389] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-api/auth-schema.html
+            - listitem [ref=f9e392]:
+              - link "Network monitoring" [ref=f9e393] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-api/network.html
+        - generic [ref=f9e396]:
+          - button "Playwright BDD (Cucumber)" [expanded] [ref=f9e397] [cursor=pointer]
+          - list [ref=f9e405]:
+            - listitem [ref=f9e406]:
+              - link "Overview" [ref=f9e407] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-cucumber/index.html
+            - listitem [ref=f9e413]:
+              - link "Setup + first run" [ref=f9e414] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-cucumber/setup.html
+            - listitem [ref=f9e417]:
+              - link "Data-driven" [ref=f9e418] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-cucumber/data-driven.html
+            - listitem [ref=f9e421]:
+              - link "CI + tags + env" [ref=f9e422] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-cucumber/ci-tags-env.html
+        - generic [ref=f9e425]:
+          - button "Playwright DevOps" [expanded] [ref=f9e426] [cursor=pointer]
+          - list [ref=f9e435]:
+            - listitem [ref=f9e436]:
+              - link "NPM Registry (JFrog/Nexus)" [ref=f9e437] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-registry/index.html
+            - listitem [ref=f9e440]:
+              - link "Docker setup" [ref=f9e441] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-docker/index.html
+            - listitem [ref=f9e444]:
+              - link "Sharding multi-container" [ref=f9e445] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-shard/index.html
+        - generic [ref=f9e448]:
+          - button "Playwright AI" [expanded] [ref=f9e449] [cursor=pointer]
+          - list [ref=f9e457]:
+            - listitem [ref=f9e458]:
+              - link "Curriculum hub" [ref=f9e459] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-ai-agents/index.html
+            - listitem [ref=f9e462]:
+              - link "Framework + AI (V2)" [ref=f9e463] [cursor=pointer]:
+                - /url: /playwright/advance-framework-ai.html
+            - listitem [ref=f9e466]:
+              - link "TTACart + AI live demo" [ref=f9e467] [cursor=pointer]:
+                - /url: /playwright/ttacart-ai/index.html
+            - listitem [ref=f9e470]:
+              - link "TTA AI Chat sandbox" [ref=f9e471] [cursor=pointer]:
+                - /url: /playwright/ai-chat/index.html
+        - generic [ref=f9e474]:
+          - button "Playwright MCP" [expanded] [ref=f9e475] [cursor=pointer]
+          - list [ref=f9e484]:
+            - listitem [ref=f9e485]:
+              - link "Curriculum hub" [ref=f9e486] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-mcp/index.html
+        - generic [ref=f9e489]:
+          - button "Playwright CLI" [expanded] [ref=f9e490] [cursor=pointer]
+          - list [ref=f9e497]:
+            - listitem [ref=f9e498]:
+              - link "Curriculum hub" [ref=f9e499] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-cli/index.html
+            - listitem [ref=f9e502]:
+              - link "SnapLocator (Chrome ext)" [ref=f9e503] [cursor=pointer]:
+                - /url: /playwright/snaplocator.html
+      - generic [ref=f9e509]:
+        - generic [ref=f9e510]: © The Testing Academy · 2026
+        - button "Toggle dark mode" [ref=f9e511] [cursor=pointer]
+    - generic [ref=f9e514]:
+      - banner [ref=f9e515]:
+        - button "Open sidebar" [ref=f9e516] [cursor=pointer]
+        - generic [ref=f9e519]:
+          - link "Practice" [ref=f9e520] [cursor=pointer]:
+            - /url: /playwright/index.html
+          - strong [ref=f9e523]: Frame Handling
+        - generic [ref=f9e524]:
+          - generic [ref=f9e525] [cursor=pointer]:
+            - checkbox "Locator markers" [checked] [ref=f9e526]
+            - generic [ref=f9e527]: Locator markers
+          - generic [ref=f9e528]: iframe + frameset
+          - button "Toggle dark mode" [ref=f9e529] [cursor=pointer]
+      - main [ref=f9e535]:
+        - region "Frame handling practice" [ref=f9e536]:
+          - generic [ref=f9e537]: Frame practice · iframe + frameset
+          - heading [level=1] [ref=f9e539]:
+            - text: Frame
+            - emphasis [ref=f9e540]: handling
+            - text: practice
+          - paragraph [ref=f9e541]:
+            - text: Two scenarios — a modern
+            - code [ref=f9e542]: <iframe>
+            - text: hosting a registration form, and a classic
+            - code [ref=f9e543]: <frameset>
+            - text: page with three named frames. Practise
+            - code [ref=f9e544]: page.frameLocator()
+            - text: ","
+            - code [ref=f9e545]: page.frames()
+            - text: ", and counting/iterating"
+            - code [ref=f9e546]: frame
+            - text: elements.
+        - region "Frame handling workspace" [ref=f9e547]:
+          - generic [ref=f9e548]:
+            - article [ref=f9e549]:
+              - heading "Vehicle registration · iframe practice" [level=3] [ref=f9e550]
+              - heading "① Single iframe — fill the embedded form" [level=2] [ref=f9e551]
+              - paragraph [ref=f9e552]:
+                - text: The form below is loaded inside an
+                - code [ref=f9e553]: iframe[id*='frame-one']
+                - text: . Practise
+                - code [ref=f9e554]: page.frameLocator(...)
+                - text: to reach
+                - code [ref=f9e555]: "#RESULT_TextField-1"
+                - text: and the rest.
+              - iframe [active] [ref=f9e557]:
+                - /baseURI: https://app.thetestingacademy.com/playwright/frames/registration-form
+                - generic [ref=f10e2]:
+                  - generic [ref=f10e3]: Inside iframe
+                  - heading "Vehicle registration" [level=1] [ref=f10e4]
+                  - paragraph [ref=f10e5]:
+                    - text: This form lives inside an iframe. Reach it from the parent page using
+                    - code [ref=f10e6]: page.frameLocator(...)
+                    - text: .
+                  - generic [ref=f10e7]:
+                    - generic [ref=f10e8]:
+                      - generic [ref=f10e9]: Vehicle name
+                      - textbox "Vehicle name" [ref=f10e10]:
+                        - /placeholder: e.g. Test Automation
+                        - text: Hyundai i10
+                    - generic [ref=f10e11]:
+                      - generic [ref=f10e12]:
+                        - generic [ref=f10e13]: Owner name
+                        - textbox "Owner name" [ref=f10e14]:
+                          - /placeholder: Aarav Sharma
+                          - text: Lin T
+                      - generic [ref=f10e15]:
+                        - generic [ref=f10e16]: Registration number
+                        - textbox "Registration number" [ref=f10e17]:
+                          - /placeholder: MH-12-AB-1234
+                    - generic [ref=f10e18]:
+                      - generic [ref=f10e19]:
+                        - generic [ref=f10e20]: Vehicle type
+                        - combobox "Vehicle type" [ref=f10e21]:
+                          - option "Select type"
+                          - option "Hatchback" [selected]
+                          - option "Sedan"
+                          - option "SUV"
+                          - option "Electric"
+                          - option "Two-wheeler"
+                      - generic [ref=f10e22]:
+                        - generic [ref=f10e23]: Year
+                        - spinbutton "Year" [ref=f10e24]: "2007"
+                    - generic [ref=f10e25]:
+                      - generic [ref=f10e26]: Notes
+                      - textbox "Notes" [active] [ref=f10e27]:
+                        - /placeholder: Any notes about the registration
+                        - text: Amazing Car
+                    - generic [ref=f10e28]:
+                      - button "Submit registration" [ref=f10e29] [cursor=pointer]
+                      - button "Reset" [ref=f10e30] [cursor=pointer]
+                    - generic [ref=f10e31]: Submitted form data will appear here.
+              - generic [ref=f9e558]:
+                - generic [ref=f9e559]:
+                  - generic [ref=f9e560]: id
+                  - text: =frame-one
+                - generic [ref=f9e561]:
+                  - generic [ref=f9e562]: name
+                  - text: =vehicle-form
+                - generic [ref=f9e563]:
+                  - generic [ref=f9e564]: data-testid
+                  - text: =iframe-form-card
+                - generic [ref=f9e565]:
+                  - generic [ref=f9e566]: title-host
+                  - text: =h3.details__form-preview-title
+              - paragraph [ref=f9e567]:
+                - text: "Selector matrix:"
+                - strong [ref=f9e568]: iframe[id*='frame-one']
+                - text: ·
+                - strong [ref=f9e569]: iframe[name='vehicle-form']
+                - text: ·
+                - strong [ref=f9e570]: iframe[title*='Vehicle']
+            - article [ref=f9e571]:
+              - heading "② Multi-frame frameset — named frames" [level=2] [ref=f9e572]
+              - paragraph [ref=f9e573]:
+                - text: A separate page renders three classic
+                - code [ref=f9e574]: <frame>
+                - text: elements (
+                - code [ref=f9e575]: main
+                - text: ","
+                - code [ref=f9e576]: side
+                - text: ","
+                - code [ref=f9e577]: footer
+                - text: ). Open it in a new tab to use
+                - code [ref=f9e578]: page.locator('//frame').all()
+                - text: and count
+                - code [ref=f9e579]: page.frames()
+                - text: .
+              - link "Open multi-frames frameset 3 frames named main / side / footer · best opened in a new tab" [ref=f9e580] [cursor=pointer]:
+                - /url: multi-frames.html
+                - generic [ref=f9e584]:
+                  - strong [ref=f9e585]: Open multi-frames frameset
+                  - generic [ref=f9e586]: 3 frames named main / side / footer · best opened in a new tab
+              - generic [ref=f9e587]:
+                - generic [ref=f9e588]: frame[name='main']
+                - generic [ref=f9e590]: frame[name='side']
+                - generic [ref=f9e592]: frame[name='footer']
+          - complementary [ref=f9e594]:
+            - generic [ref=f9e595]:
+              - heading "What students should practise" [level=3] [ref=f9e596]
+              - list [ref=f9e597]:
+                - listitem [ref=f9e598]:
+                  - text: Reach
+                  - code [ref=f9e599]: "#RESULT_TextField-1"
+                  - text: via
+                  - code [ref=f9e600]: page.frameLocator("iframe[id*='frame-one']")
+                  - text: and fill it.
+                - listitem [ref=f9e601]:
+                  - text: Read the outer-page heading
+                  - code [ref=f9e602]: h3.details__form-preview-title
+                  - text: and assert the page title.
+                - listitem [ref=f9e603]:
+                  - text: On the frameset page, use
+                  - code [ref=f9e604]: frameLocator("[name='main']")
+                  - text: and read its h2.
+                - listitem [ref=f9e605]:
+                  - text: Count frames via
+                  - code [ref=f9e606]: page.locator('//frame').all()
+                  - text: and
+                  - code [ref=f9e607]: page.frames().length
+                  - text: .
+                - listitem [ref=f9e608]: Iterate frames and log each frame's name and src.
+            - group [ref=f9e609]:
+              - generic "Playwright solution Both scenarios — iframe form fill and frameset enumeration. Show solution" [ref=f9e610] [cursor=pointer]:
+                - generic [ref=f9e614]:
+                  - strong [ref=f9e615]: Playwright solution
+                  - generic [ref=f9e616]: Both scenarios — iframe form fill and frameset enumeration.
+                - generic [ref=f9e617]: Show solution
+```
+
+# Test source
+
+```ts
+  1  | import {test, expect, FrameLocator, Locator} from '@playwright/test';
+  2  | 
+  3  | test("Verify user can access with iframe elements", async({page}) =>{
+  4  | 
+  5  |     await page.goto("https://app.thetestingacademy.com/playwright/frames/");
+  6  |     
+  7  |     let vehicleFrame: FrameLocator = page.frameLocator('#frame-one');
+  8  |     
+  9  |     await vehicleFrame.locator('#RESULT_TextField-1').fill("Hyundai i10");
+  10 |     await vehicleFrame.locator('#RESULT_TextField-2').fill("Lin T");
+  11 |     await vehicleFrame.locator('#RESULT_RadioButton-1').selectOption('Hatchback');
+  12 |     await vehicleFrame.locator('#RESULT_TextField-4').fill("2007");
+  13 |     await vehicleFrame.locator('#RESULT_TextArea-1').fill("Amazing Car");
+> 14 |     await vehicleFrame.getByRole("button", {name: '/Submit registration/i'}).click();
+     |                                                                              ^ Error: locator.click: Test timeout of 30000ms exceeded.
+  15 | 
+  16 | 
+  17 | })
+```
