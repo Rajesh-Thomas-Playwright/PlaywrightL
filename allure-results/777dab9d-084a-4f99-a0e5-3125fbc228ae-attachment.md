@@ -1,0 +1,480 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: 14_SVG\38_SVG_Advance.spec.ts >> Verify SVG Elements
+- Location: tests\14_SVG\38_SVG_Advance.spec.ts:5:1
+
+# Error details
+
+```
+Test timeout of 30000ms exceeded.
+```
+
+```
+Error: locator.click: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: /Q3-bar/ })
+  - operation was aborted: Test timeout of 30000ms exceeded.
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=f2e1]:
+  - 'region "Announcement: Playwright Automation Mastery new batch" [ref=f2e2]':
+    - generic [ref=f2e3]: LIVE
+    - link "Playwright Automation Mastery" [ref=f2e5] [cursor=pointer]:
+      - /url: https://class.thetestingacademy.com/playwright-automation-mastery-course
+    - generic [ref=f2e6]: New batch
+    - generic [ref=f2e7]: "|"
+    - generic [ref=f2e8]:
+      - text: Code
+      - code [ref=f2e9]: PROMODE
+    - link "Enroll" [ref=f2e10] [cursor=pointer]:
+      - /url: https://class.thetestingacademy.com/playwright-automation-mastery-course
+    - link "Chat on WhatsApp" [ref=f2e11] [cursor=pointer]:
+      - /url: https://sdet.live/WhatsApp
+      - text: ☎
+    - button "Dismiss banner" [ref=f2e12] [cursor=pointer]: ×
+  - generic [ref=f2e13]:
+    - complementary "Practice navigation" [ref=f2e14]:
+      - generic [ref=f2e15]:
+        - link "T The Testing Academy" [ref=f2e16] [cursor=pointer]:
+          - /url: /playwright/index.html
+          - generic [ref=f2e17]: T
+          - strong [ref=f2e19]: The Testing Academy
+        - button "Toggle sidebar" [ref=f2e20] [cursor=pointer]
+      - generic [ref=f2e24]:
+        - searchbox "/" [ref=f2e28]
+        - generic [ref=f2e29]: /
+      - navigation [ref=f2e30]:
+        - generic [ref=f2e31]:
+          - button "JavaScript" [expanded] [ref=f2e32] [cursor=pointer]
+          - list [ref=f2e39]:
+            - listitem [ref=f2e40]:
+              - link "Overview" [ref=f2e41] [cursor=pointer]:
+                - /url: /playwright/learn/javascript/index.html
+            - listitem [ref=f2e47]:
+              - link "Foundations (ch 1-4)" [ref=f2e48] [cursor=pointer]:
+                - /url: /playwright/learn/javascript/foundations.html
+            - listitem [ref=f2e51]:
+              - generic [ref=f2e52]:
+                - generic [ref=f2e54]: Control flow (ch 5-7)
+                - generic [ref=f2e55]: soon
+            - listitem [ref=f2e56]:
+              - generic [ref=f2e57]:
+                - generic [ref=f2e59]: Data structures (ch 8-12)
+                - generic [ref=f2e60]: soon
+            - listitem [ref=f2e61]:
+              - generic [ref=f2e62]:
+                - generic [ref=f2e64]: Functions (ch 9 + 13)
+                - generic [ref=f2e65]: soon
+            - listitem [ref=f2e66]:
+              - generic [ref=f2e67]:
+                - generic [ref=f2e69]: Async (ch 14-15)
+                - generic [ref=f2e70]: soon
+            - listitem [ref=f2e71]:
+              - generic [ref=f2e72]:
+                - generic [ref=f2e74]: OOP (ch 16-17)
+                - generic [ref=f2e75]: soon
+            - listitem [ref=f2e76]:
+              - link "JS notes" [ref=f2e77] [cursor=pointer]:
+                - /url: /playwright/notes.html
+        - generic [ref=f2e84]:
+          - button "TypeScript" [expanded] [ref=f2e85] [cursor=pointer]
+          - list [ref=f2e92]:
+            - listitem [ref=f2e93]:
+              - link "Overview" [ref=f2e94] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html
+            - listitem [ref=f2e100]:
+              - link "Setup + basics" [ref=f2e101] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-1
+            - listitem [ref=f2e104]:
+              - link "Types deep dive" [ref=f2e105] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-2
+            - listitem [ref=f2e108]:
+              - link "Interfaces" [ref=f2e109] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-3
+            - listitem [ref=f2e112]:
+              - link "Enums" [ref=f2e113] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-4
+            - listitem [ref=f2e116]:
+              - link "Generics" [ref=f2e117] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-5
+            - listitem [ref=f2e120]:
+              - link "Access modifiers + classes" [ref=f2e121] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-6
+        - generic [ref=f2e124]:
+          - button "Playwright fundamentals" [expanded] [ref=f2e125] [cursor=pointer]
+          - list [ref=f2e132]:
+            - listitem [ref=f2e133]:
+              - link "Overview" [ref=f2e134] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-fundamentals/overview.html
+            - listitem [ref=f2e140]:
+              - link "Architecture deep dive" [ref=f2e141] [cursor=pointer]:
+                - /url: /playwright/playwright-e2e-architecture-blueprint.html
+            - listitem [ref=f2e144]:
+              - link "LangChain agent guide" [ref=f2e145] [cursor=pointer]:
+                - /url: /playwright/playwright-agent-with-langchain.html
+            - listitem [ref=f2e148]:
+              - link "Playwright MCP tutorial" [ref=f2e149] [cursor=pointer]:
+                - /url: /playwright/playwright-mcp.html
+            - listitem [ref=f2e152]:
+              - link "AI agents guide" [ref=f2e153] [cursor=pointer]:
+                - /url: /playwright/playwright-ai-agents.html
+            - listitem [ref=f2e156]:
+              - link "Curriculum hub" [ref=f2e157] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-fundamentals/index.html
+            - listitem [ref=f2e160]:
+              - link "Multiple Element Filter" [ref=f2e161] [cursor=pointer]:
+                - /url: /playwright/multiple_element_filter.html
+            - listitem [ref=f2e167]:
+              - link "Web Table Directory" [ref=f2e168] [cursor=pointer]:
+                - /url: /playwright/webtable.html
+            - listitem [ref=f2e176]:
+              - link "QA Profile Form" [ref=f2e177] [cursor=pointer]:
+                - /url: /playwright/tables/practice.html
+            - listitem [ref=f2e183]:
+              - link "Companies Table" [ref=f2e184] [cursor=pointer]:
+                - /url: /playwright/tables/webtable.html
+            - listitem [ref=f2e190]:
+              - link "Tall Buildings Table" [ref=f2e191] [cursor=pointer]:
+                - /url: /playwright/tables/webtable1.html
+            - listitem [ref=f2e196]:
+              - link "Custom Dropdowns" [ref=f2e197] [cursor=pointer]:
+                - /url: /playwright/tables/dropdowns.html
+            - listitem [ref=f2e203]:
+              - link "Select Box Variants" [ref=f2e204] [cursor=pointer]:
+                - /url: /playwright/tables/select-boxes.html
+            - listitem [ref=f2e210]:
+              - link "Sortable Admin Table" [ref=f2e211] [cursor=pointer]:
+                - /url: /playwright/tables/sortable.html
+            - listitem [ref=f2e218]:
+              - link "Cricket Scorecard" [ref=f2e219] [cursor=pointer]:
+                - /url: /playwright/tables/scorecard.html
+            - listitem [ref=f2e225]:
+              - link "Frames overview" [ref=f2e226] [cursor=pointer]:
+                - /url: /playwright/frames/index.html
+            - listitem [ref=f2e231]:
+              - link "Multi-frame frameset" [ref=f2e232] [cursor=pointer]:
+                - /url: /playwright/frames/multi-frames.html
+            - listitem [ref=f2e240]:
+              - link "Nested iframes" [ref=f2e241] [cursor=pointer]:
+                - /url: /playwright/frames/nested-iframes.html
+            - listitem [ref=f2e248]:
+              - link "Courses frameset" [ref=f2e249] [cursor=pointer]:
+                - /url: /playwright/frames/courses-frameset.html
+            - listitem [ref=f2e254]:
+              - link "SVG locators" [ref=f2e255] [cursor=pointer]:
+                - /url: /playwright/widgets/svg.html
+            - listitem [ref=f2e262]:
+              - link "Shadow DOM" [ref=f2e263] [cursor=pointer]:
+                - /url: /playwright/widgets/shadow-dom.html
+            - listitem [ref=f2e268]:
+              - link "Calendar / date picker" [ref=f2e269] [cursor=pointer]:
+                - /url: /playwright/widgets/calendar.html
+            - listitem [ref=f2e274]:
+              - link "Drag and drop" [ref=f2e275] [cursor=pointer]:
+                - /url: /playwright/widgets/dnd.html
+            - listitem [ref=f2e278]:
+              - link "Toasts and notifications" [ref=f2e279] [cursor=pointer]:
+                - /url: /playwright/widgets/toasts.html
+            - listitem [ref=f2e282]:
+              - link "Native dialogs" [ref=f2e283] [cursor=pointer]:
+                - /url: /playwright/widgets/dialogs.html
+            - listitem [ref=f2e288]:
+              - link "Hover menus" [ref=f2e289] [cursor=pointer]:
+                - /url: /playwright/widgets/hover-menu.html
+            - listitem [ref=f2e294]:
+              - link "Right-click menu" [ref=f2e295] [cursor=pointer]:
+                - /url: /playwright/widgets/context-menu.html
+            - listitem [ref=f2e300]:
+              - link "Keyboard navigation" [ref=f2e301] [cursor=pointer]:
+                - /url: /playwright/widgets/keyboard-form.html
+            - listitem [ref=f2e307]:
+              - link "Windows and Tabs" [ref=f2e308] [cursor=pointer]:
+                - /url: /playwright/widgets/windows-tabs.html
+            - listitem [ref=f2e311]:
+              - link "Upload and Download" [ref=f2e312] [cursor=pointer]:
+                - /url: /playwright/widgets/upload-download.html
+            - listitem [ref=f2e315]:
+              - link "Scroll" [ref=f2e316] [cursor=pointer]:
+                - /url: /playwright/widgets/scroll.html
+            - listitem [ref=f2e322]:
+              - link "Assertions (expect)" [ref=f2e323] [cursor=pointer]:
+                - /url: /playwright/widgets/expect.html
+            - listitem [ref=f2e328]:
+              - link "Test modifiers, hooks, data" [ref=f2e329] [cursor=pointer]:
+                - /url: /playwright/widgets/test-modifiers.html
+            - listitem [ref=f2e332]:
+              - link "Data-driven + POM" [ref=f2e333] [cursor=pointer]:
+                - /url: /playwright/widgets/data-driven.html
+            - listitem [ref=f2e340]:
+              - link "Network interception" [ref=f2e341] [cursor=pointer]:
+                - /url: /playwright/network/intercept.html
+            - listitem [ref=f2e346]:
+              - link "TTACart demo" [ref=f2e347] [cursor=pointer]:
+                - /url: /playwright/ttacart/index.html
+            - listitem [ref=f2e354]:
+              - link "TTAStays booking" [ref=f2e355] [cursor=pointer]:
+                - /url: /playwright/booking/index.html
+            - listitem [ref=f2e361]:
+              - link "Advance Playwright framework" [ref=f2e362] [cursor=pointer]:
+                - /url: /playwright/advance-framework.html
+        - generic [ref=f2e368]:
+          - button "Playwright API Testing" [expanded] [ref=f2e369] [cursor=pointer]
+          - list [ref=f2e376]:
+            - listitem [ref=f2e377]:
+              - link "Overview" [ref=f2e378] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-api/index.html
+            - listitem [ref=f2e384]:
+              - link "CRUD basics" [ref=f2e385] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-api/crud.html
+            - listitem [ref=f2e388]:
+              - link "Auth + Schema" [ref=f2e389] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-api/auth-schema.html
+            - listitem [ref=f2e392]:
+              - link "Network monitoring" [ref=f2e393] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-api/network.html
+        - generic [ref=f2e396]:
+          - button "Playwright BDD (Cucumber)" [expanded] [ref=f2e397] [cursor=pointer]
+          - list [ref=f2e405]:
+            - listitem [ref=f2e406]:
+              - link "Overview" [ref=f2e407] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-cucumber/index.html
+            - listitem [ref=f2e413]:
+              - link "Setup + first run" [ref=f2e414] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-cucumber/setup.html
+            - listitem [ref=f2e417]:
+              - link "Data-driven" [ref=f2e418] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-cucumber/data-driven.html
+            - listitem [ref=f2e421]:
+              - link "CI + tags + env" [ref=f2e422] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-cucumber/ci-tags-env.html
+        - generic [ref=f2e425]:
+          - button "Playwright DevOps" [expanded] [ref=f2e426] [cursor=pointer]
+          - list [ref=f2e435]:
+            - listitem [ref=f2e436]:
+              - link "NPM Registry (JFrog/Nexus)" [ref=f2e437] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-registry/index.html
+            - listitem [ref=f2e440]:
+              - link "Docker setup" [ref=f2e441] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-docker/index.html
+            - listitem [ref=f2e444]:
+              - link "Sharding multi-container" [ref=f2e445] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-shard/index.html
+        - generic [ref=f2e448]:
+          - button "Playwright AI" [expanded] [ref=f2e449] [cursor=pointer]
+          - list [ref=f2e457]:
+            - listitem [ref=f2e458]:
+              - link "Curriculum hub" [ref=f2e459] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-ai-agents/index.html
+            - listitem [ref=f2e462]:
+              - link "Framework + AI (V2)" [ref=f2e463] [cursor=pointer]:
+                - /url: /playwright/advance-framework-ai.html
+            - listitem [ref=f2e466]:
+              - link "TTACart + AI live demo" [ref=f2e467] [cursor=pointer]:
+                - /url: /playwright/ttacart-ai/index.html
+            - listitem [ref=f2e470]:
+              - link "TTA AI Chat sandbox" [ref=f2e471] [cursor=pointer]:
+                - /url: /playwright/ai-chat/index.html
+        - generic [ref=f2e474]:
+          - button "Playwright MCP" [expanded] [ref=f2e475] [cursor=pointer]
+          - list [ref=f2e484]:
+            - listitem [ref=f2e485]:
+              - link "Curriculum hub" [ref=f2e486] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-mcp/index.html
+        - generic [ref=f2e489]:
+          - button "Playwright CLI" [expanded] [ref=f2e490] [cursor=pointer]
+          - list [ref=f2e497]:
+            - listitem [ref=f2e498]:
+              - link "Curriculum hub" [ref=f2e499] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-cli/index.html
+            - listitem [ref=f2e502]:
+              - link "SnapLocator (Chrome ext)" [ref=f2e503] [cursor=pointer]:
+                - /url: /playwright/snaplocator.html
+      - generic [ref=f2e509]:
+        - generic [ref=f2e510]: © The Testing Academy · 2026
+        - button "Toggle dark mode" [ref=f2e511] [cursor=pointer]
+    - generic [ref=f2e514]:
+      - banner [ref=f2e515]:
+        - button "Open sidebar" [ref=f2e516] [cursor=pointer]
+        - generic [ref=f2e519]:
+          - link "Practice" [ref=f2e520] [cursor=pointer]:
+            - /url: /playwright/index.html
+          - generic [ref=f2e523]: Widgets
+          - strong [ref=f2e526]: SVG locators
+        - generic [ref=f2e527]:
+          - generic [ref=f2e528] [cursor=pointer]:
+            - checkbox "Locator markers" [checked] [ref=f2e529]
+            - generic [ref=f2e530]: Locator markers
+          - generic [ref=f2e531]: 3 SVG demos
+          - button "Toggle dark mode" [ref=f2e532] [cursor=pointer]
+      - main [ref=f2e538]:
+        - region "SVG locators practice" [ref=f2e539]:
+          - generic [ref=f2e540]: Widget practice · Inline SVG
+          - heading [level=1] [ref=f2e542]:
+            - text: SVG
+            - emphasis [ref=f2e543]: locators
+            - text: practice
+          - paragraph [ref=f2e544]:
+            - text: Three inline-SVG widgets — a shape gallery, an interactive bar chart, and a star rating control. Practise SVG-aware locators, ARIA
+            - code [ref=f2e545]: role
+            - text: + accessible name, and
+            - code [ref=f2e546]: data-testid
+            - text: on SVG nodes. SVG
+            - code [ref=f2e547]: circle
+            - text: /
+            - code [ref=f2e548]: rect
+            - text: /
+            - code [ref=f2e549]: path
+            - text: all work with normal CSS selectors.
+        - region "SVG practice workspace" [ref=f2e550]:
+          - generic [ref=f2e551]:
+            - article [ref=f2e552]:
+              - heading "① Shape gallery" [level=2] [ref=f2e553]
+              - paragraph [ref=f2e554]:
+                - text: Click any shape to select it. Each node has an
+                - code [ref=f2e555]: id
+                - text: ","
+                - code [ref=f2e556]: data-testid
+                - text: ", and an"
+                - code [ref=f2e557]: aria-label
+                - text: .
+              - img "Shape gallery" [ref=f2e559]:
+                - generic "Red circle" [ref=f2e560] [cursor=pointer]
+                - generic "Blue circle" [ref=f2e561] [cursor=pointer]
+                - generic "Amber rectangle" [ref=f2e562] [cursor=pointer]
+                - generic "Mint triangle" [ref=f2e563] [cursor=pointer]
+                - generic "Violet star" [ref=f2e564] [cursor=pointer]
+              - generic [ref=f2e565]:
+                - generic [ref=f2e566]:
+                  - generic [ref=f2e567]: id
+                  - text: =circle-red · circle-blue · rect-amber · triangle-mint · star-violet
+                - generic [ref=f2e568]:
+                  - generic [ref=f2e569]: data-testid
+                  - text: "=shape-{name}"
+                - generic [ref=f2e570]:
+                  - generic [ref=f2e571]: role
+                  - text: =img + aria-label per shape
+              - generic [ref=f2e572]: No shape selected yet.
+            - article [ref=f2e573]:
+              - heading "② Bar chart" [level=2] [ref=f2e574]
+              - paragraph [ref=f2e575]:
+                - text: Click any bar to highlight it. Each
+                - code [ref=f2e576]: rect
+                - text: is a button-shaped target with
+                - code [ref=f2e577]: role="button"
+                - text: and an aria-label like "Q3 bar — 78".
+              - img "Quarterly revenue chart" [ref=f2e579]:
+                - button "Q1 bar — 42" [ref=f2e580] [cursor=pointer]
+                - button "Q2 bar — 64" [ref=f2e581] [cursor=pointer]
+                - button "Q3 bar — 78" [ref=f2e582] [cursor=pointer]
+                - button "Q4 bar — 92" [ref=f2e583] [cursor=pointer]
+                - button "Q5 bar — 56" [ref=f2e584] [cursor=pointer]
+                - generic [ref=f2e585]: Q1
+                - generic [ref=f2e586]: Q2
+                - generic [ref=f2e587]: Q3
+                - generic [ref=f2e588]: Q4
+                - generic [ref=f2e589]: Q5
+                - generic [ref=f2e590]: "42"
+                - generic [ref=f2e591]: "64"
+                - generic [ref=f2e592]: "78"
+                - generic [ref=f2e593]: "92"
+                - generic [ref=f2e594]: "56"
+              - generic [ref=f2e595]:
+                - generic [ref=f2e596]:
+                  - generic [ref=f2e597]: data-testid
+                  - text: =bar-q1 … bar-q5
+                - generic [ref=f2e598]:
+                  - generic [ref=f2e599]: data-quarter
+                  - text: =Q1 … Q5
+                - generic [ref=f2e600]:
+                  - generic [ref=f2e601]: role
+                  - text: =button · aria-label="Q<n> bar — <value>"
+              - generic [ref=f2e602]: No bar selected yet.
+            - article [ref=f2e603]:
+              - heading "③ Star rating" [level=2] [ref=f2e604]
+              - paragraph [ref=f2e605]:
+                - text: Click a star to set the rating. Each star is a clickable
+                - code [ref=f2e606]: polygon
+                - text: with
+                - code [ref=f2e607]: role="radio"
+                - text: and an aria-label.
+              - generic [ref=f2e608]:
+                - radiogroup "Rate from 1 to 5" [ref=f2e609]:
+                  - radio "1 star" [ref=f2e610] [cursor=pointer]
+                  - radio "2 stars" [ref=f2e611] [cursor=pointer]
+                  - radio "3 stars" [ref=f2e612] [cursor=pointer]
+                  - radio "4 stars" [ref=f2e613] [cursor=pointer]
+                  - radio "5 stars" [ref=f2e614] [cursor=pointer]
+                - generic [ref=f2e615]: "Rating: 0 / 5"
+              - generic [ref=f2e616]:
+                - generic [ref=f2e617]:
+                  - generic [ref=f2e618]: data-testid
+                  - text: =star-1 … star-5 · stars-readout
+                - generic [ref=f2e619]:
+                  - generic [ref=f2e620]: role
+                  - text: =radio · aria-label="N stars"
+                - generic [ref=f2e621]:
+                  - generic [ref=f2e622]: group
+                  - text: =svg[role=radiogroup]
+          - complementary [ref=f2e623]:
+            - generic [ref=f2e624]:
+              - heading "What students should practise" [level=3] [ref=f2e625]
+              - list [ref=f2e626]:
+                - listitem [ref=f2e627]:
+                  - text: Click an SVG
+                  - code [ref=f2e628]: circle
+                  - text: by id and assert it gets the
+                  - code [ref=f2e629]: .is-selected
+                  - text: class.
+                - listitem [ref=f2e630]:
+                  - text: "Reach a bar by accessible name:"
+                  - code [ref=f2e631]: "getByRole('button', { name: /Q3 bar/ })"
+                  - text: .
+                - listitem [ref=f2e632]:
+                  - text: Read
+                  - code [ref=f2e633]: data-quarter
+                  - text: +
+                  - code [ref=f2e634]: data-value
+                  - text: after clicking and assert in the output.
+                - listitem [ref=f2e635]:
+                  - text: Use
+                  - code [ref=f2e636]: "getByRole('radio', { name: '4 stars' })"
+                  - text: to set a rating and confirm the readout.
+                - listitem [ref=f2e637]:
+                  - text: Iterate every
+                  - code [ref=f2e638]: .bar
+                  - text: ", click each, and verify the output cycles through Q1–Q5."
+            - group [ref=f2e639]:
+              - generic "Playwright solution SVG nodes work with the same selectors as HTML. Show solution" [ref=f2e640] [cursor=pointer]:
+                - generic [ref=f2e644]:
+                  - strong [ref=f2e645]: Playwright solution
+                  - generic [ref=f2e646]: SVG nodes work with the same selectors as HTML.
+                - generic [ref=f2e647]: Show solution
+```
+
+# Test source
+
+```ts
+  1  | import { test, expect, Locator } from '@playwright/test';
+  2  | 
+  3  | const URL = "https://app.thetestingacademy.com/playwright/widgets/svg";
+  4  | 
+  5  | test("Verify SVG Elements", async ({ page }) => {
+  6  | 
+  7  |     await page.goto(URL);
+> 8  |     await page.getByRole("button", {name:/Q3-bar/}).click();
+     |                                                     ^ Error: locator.click: Test timeout of 30000ms exceeded.
+  9  |     
+  10 | 
+  11 | 
+  12 | })
+```
